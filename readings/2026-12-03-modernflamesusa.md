@@ -7,7 +7,7 @@ Read through the browser on 2026-12-03 (ET). Scope: posts from 2026-06-03 to the
 Modern Flames (modernflamesusa) | 2,549 followers | 385 following | 216 posts
 Bio: "The innovative leader in modern, contemporary electric fireplace design and technology"
 Link: www.modernflames.com (plus 1 more link)
-Highlights: not read
+Highlights: Inspo, HPBExpo 26’ · Pinned: 2 posts from 2022 and 2024, outside the scope
 
 ## PART B. POSTS
 
@@ -49,7 +49,10 @@ Own captions polished, no hashtags, link to blog or bio. Dealer captions with ha
 Creators, dealers, designers. No staff.
 
 6. Comment replies (check 5 posts: does the brand answer?)
-Not rechecked. On 2026-11-05: no replies to user comments.
+- DfzlZZaFz03, DfTPLEJMMnC, DfCwfFUPulk (dealer posts): the brand left an emoji comment on two of them, no reply to users.
+- De2eX49tosA (builtbycarlene, 28 comments): brand emoji comment only.
+- C8svFDhNWHI (pinned, 2024): no reply.
+Verdict: emoji comments on partner posts, no replies to users.
 
 7. What changed since the reading of 2026-11-05
 Only 1 post in four weeks, a dealer photo of a Redstone remodel (thefireplaceandpatioplace). No creator Reel and no own post. Followers 2,536 to 2,549.
@@ -58,6 +61,6 @@ Only 1 post in four weeks, a dealer photo of a Redstone remodel (thefireplaceand
 
 - Read from the profile grid and the Reels tab data Instagram loads in a logged in browser, not post by post. Numbers are exact as Instagram served them on 2026-12-03.
 - Dates of posts that only show on the Reels tab come from the post ID, accurate to the minute.
-- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; for the new posts they are set from the caption and partner data, without opening each image.
-- Comment replies were not rechecked in this reading; the verdicts in point 6 are from 2026-11-05.
+- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; the new posts were classified looking at the cover image of each one.
+- Comment replies checked on the 5 most recent posts with comments, reading the first page of comments and every reply thread.
 - Partner Reels where Instagram returns a like count far below the comments are marked hidden, as in earlier readings.

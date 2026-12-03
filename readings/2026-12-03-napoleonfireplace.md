@@ -7,7 +7,7 @@ Read through the browser on 2026-12-03 (ET). Scope: posts from 2026-06-03 to the
 Napoleon Fireplaces (napoleonfireplace) | 16,402 followers | 552 following | 2,313 posts
 Bio: "Elevating every space with innovative, design-forward fireplaces and outdoor products."
 Link: shor.by/napoleonfireplaces
-Highlights: not read
+Highlights: Design Council · Pinned: none
 
 ## PART B. POSTS
 
@@ -16,7 +16,7 @@ Columns: url | date | weekday | hour (ET) | format | likes | comments | views | 
 ```
 https://www.instagram.com/napoleonfireplace/p/DgdbN7NMW8f/ | 2026-12-02 | Wed | 15:35 | Photo | 20 | 0 | n/a | n/a | n/a | 3 | paid partnership: jessica_cinnamon_design | Design Council branded template | designer tips, no one-size design | yes | none | There’s no one-size-fits-all approach to great design. 🔥 From the materials you choose to the way you arrange a space, e
 https://www.instagram.com/napoleonfireplace/p/DgYR-tihSMm/ | 2026-11-30 | Mon | 15:38 | Photo | 19 | 0 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | Havelock Elite gas stove | no | none | Some design features never go out of style. 🔥 Whether it’s tucked into a cozy reading nook or creating a welcoming focal
-https://www.instagram.com/napoleonfireplace/p/DgQYtaqhzPK/ | 2026-11-27 | Fri | 14:03 | Photo | 6 | 0 | n/a | n/a | n/a | 3 | none | other (tips carousel graphic) | six ways to make a space feel luxurious | yes | none | What makes a space feel truly luxurious? ✨ From the materials you choose to the way you light the room, thoughtful detai
+https://www.instagram.com/napoleonfireplace/p/DgQYtaqhzPK/ | 2026-11-27 | Fri | 14:03 | Photo | 6 | 0 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | six ways to make a space feel luxurious | no | none | What makes a space feel truly luxurious? ✨ From the materials you choose to the way you light the room, thoughtful detai
 https://www.instagram.com/napoleonfireplace/p/DgLNj68M-TQ/ | 2026-11-25 | Wed | 13:49 | Photo | 31 | 4 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | Tall Bay Luxuria clean-face design | no | none | When designing around a fireplace, the view of the flames can be just as important as the materials surrounding them. Th
 https://www.instagram.com/napoleonfireplace/reel/DgGJ1Y2JDMN/ | 2026-11-23 | Mon | 14:41 | Reel | 57 | 4 | 1571 | n/a | n/a | 3 | paid partnership: alairhomes.king, alairhomes | Design Council branded template | John Bella on Tall Bay Luxuria | yes | none | Napoleon Design Council member John Bella of @alairhomes shares what makes the new Napoleon® Tall Bay Luxuria Gas Firepl
 https://www.instagram.com/napoleonfireplace/p/Df-WzNBB75k/ | 2026-11-20 | Fri | 14:00 | Photo | 21 | 3 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | Rosedale 2 gas insert features | no | none | Give your old fireplace a new beginning. 🔥 The Napoleon Rosedale 2 Gas Fireplace Insert brings modern convenience, custo
@@ -24,7 +24,7 @@ https://www.instagram.com/napoleonfireplace/reel/Df7-80rBuZ4/ | 2026-11-19 | Thu
 https://www.instagram.com/napoleonfireplace/p/Df0RrcbvndC/ | 2026-11-16 | Mon | 16:04 | Photo | 23 | 3 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | bedroom fireplace idea | no | none | Who says the living room gets to have all the fireplaces? 🔥 A fireplace can be a beautiful centrepiece for your living r
 https://www.instagram.com/napoleonfireplace/reel/DfsRmvJB8y-/ | 2026-11-13 | Fri | 13:30 | Reel | 95 | 15 | 2614 | n/a | n/a | 3 | paid partnership: alairhomes.king, alairhomes.ontario, alairhomes | Design Council branded template | John Bella: plan fireplace placement first | yes | none | Installing a fireplace in your home? Plan your space out first!🔥 Napoleon Design Council member John Bella from @alairho
 https://www.instagram.com/napoleonfireplace/p/DfnVTYSBevj/ | 2026-11-11 | Wed | 15:26 | Photo | 9 | 1 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | Scandinavian aesthetic design tips | no | none | Looking to capture the Scandinavian aesthetic in your home’s design? Focus on everyday comfort, natural elements, and th
-https://www.instagram.com/napoleonfireplace/p/DfiKTylh5Rh/ | 2026-11-09 | Mon | 15:13 | Photo | 20 | 0 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | Rosedale insert fresh take | no | none | Get a fresh take on your fireplace, without starting from scratch. 🔥 Whether you’re giving an old wood-burning fireplace
+https://www.instagram.com/napoleonfireplace/p/DfiKTylh5Rh/ | 2026-11-09 | Mon | 15:13 | Photo | 20 | 0 | n/a | n/a | n/a | 3 | none | product only | Rosedale insert fresh take | no | none | Get a fresh take on your fireplace, without starting from scratch. 🔥 Whether you’re giving an old wood-burning fireplace
 https://www.instagram.com/napoleonfireplace/p/DfabGnaH3-6/ | 2026-11-06 | Fri | 15:05 | Carousel | 23 | 0 | n/a | 4 | n/a | 3 | none | room or lifestyle interior | Phantom outdoor electric heater | no | none | From grilling and dining to relaxing outdoors, the Napoleon Phantom Freestand Electric Heater brings warmth and flexibil
 https://www.instagram.com/napoleonfireplace/reel/DfVQnmLJGMI/ | 2026-11-04 | Wed | 15:00 | Reel | 37 | 9 | 33092 | n/a | n/a | 3 | paid partnership: designs_av | Design Council branded template | designs_av custom home linear fireplace | yes | none | Napoleon Design Council member @designs_av takes us behind the scenes of a custom home where a linear Napoleon fireplace
 https://www.instagram.com/napoleonfireplace/p/DfQL1oHH1A8/ | 2026-11-02 | Mon | 15:39 | Carousel | 46 | 1 | n/a | 5 | n/a | 3 | none | room or lifestyle interior | Elevation X gas personalization | no | "How would you design your gas fireplace? Visit the link in our bio!" | Your space, your style, your perfect fireplace. 🔥 The Napoleon Elevation X Gas Fireplace offers plenty of ways to person
@@ -115,7 +115,7 @@ https://www.instagram.com/napoleonfireplace/p/DZN35ThvpIg/ | 2026-06-05 | Fri | 
 ## PART C. OBSERVATIONS
 
 1. Visual style
-Design Council template (marble, round portrait, yellow headline, logo) and polished, mostly rendered product rooms. November added tip carousels and graphics.
+Design Council template (marble, round portrait, yellow headline, logo) and polished, mostly rendered product rooms. November added design tip carousels with lifestyle covers (Scandinavian, six ways to feel luxurious).
 
 2. Recurring series
 Design Council paid posts about weekly, launch waves (Tall Bay Luxuria, Rosedale 2), design tips, outdoor heaters, dealer collabs, House and Home in summer.
@@ -130,7 +130,12 @@ Hook and flame emoji, full product name, two to four sentences, always 3 hashtag
 Council designers and builders (John Bella of alairhomes, Michelle Berwick, Jessica Cinnamon), House and Home, dealers.
 
 6. Comment replies (check 5 posts: does the brand answer?)
-Not rechecked. On 2026-11-05: answered on 4 of 5.
+- DgLNj68M-TQ (Tall Bay Luxuria, 4 comments): yes.
+- DgGJ1Y2JDMN (Council Reel, 4 comments): no reply.
+- Df-WzNBB75k (Rosedale 2, 3 comments): yes.
+- Df0RrcbvndC (bedroom fireplace, 3 comments): yes.
+- DfsRmvJB8y- (Council Reel, 15 comments): yes, 3 replies.
+Verdict: answered on 4 of 5, same as 2026-11-05. Short, warm replies tagging the user.
 
 7. What changed since the reading of 2026-11-05
 12 posts. Three Council Reels (13, 19, 23 November) got 2,614, 872 and 1,571 views, against 33,092 for the one on 4 November, and the Council photo of 2 December has 20 likes. Paid promotion looks paused. Followers 16,330 to 16,402.
@@ -139,6 +144,6 @@ Not rechecked. On 2026-11-05: answered on 4 of 5.
 
 - Read from the profile grid and the Reels tab data Instagram loads in a logged in browser, not post by post. Numbers are exact as Instagram served them on 2026-12-03.
 - Dates of posts that only show on the Reels tab come from the post ID, accurate to the minute.
-- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; for the new posts they are set from the caption and partner data, without opening each image.
-- Comment replies were not rechecked in this reading; the verdicts in point 6 are from 2026-11-05.
+- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; the new posts were classified looking at the cover image of each one.
+- Comment replies checked on the 5 most recent posts with comments, reading the first page of comments and every reply thread.
 - Partner Reels where Instagram returns a like count far below the comments are marked hidden, as in earlier readings.

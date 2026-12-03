@@ -7,20 +7,20 @@ Read through the browser on 2026-12-03 (ET). Scope: posts from 2026-06-03 to the
 Dimplex North America (dimplex_northamerica) | 19,432 followers | 583 following | 1,407 posts
 Bio: "Experience Better Living."
 Link: www.dimplex.com (plus 1 more link)
-Highlights: Fireplaces, DIY Inspiration
+Highlights: Fireplaces, DIY Inspiration · Pinned: none
 
 ## PART B. POSTS
 
 Columns: url | date | weekday | hour (ET) | format | likes | comments | views | slides | reel_seconds | hashtags | collab | visual_type | topic | text_on_media | cta | caption
 
 ```
-https://www.instagram.com/ciarakenaston/reel/DgRBMgDS8c4/ | 2026-11-27 | Fri | 20:00 | Reel | hidden | 96 | 10898 | n/a | n/a | 2 | collab: ciarakenaston | customer home or repost | antique mantel with Revillusion Herringbone, Christmas | no | none | I’ve dreamed of having a real mantel to decorate for Christmas for years, and now it’s finally here! We found this antiq
-https://www.instagram.com/shaye_prairies/reel/DgF62SAs0pG/ | 2026-11-23 | Mon | 12:29 | Reel | 3 | 0 | 282 | n/a | n/a | 0 | collab: shaye_prairies | customer home or repost | creator fireplace Reel, no caption | no | none | (no caption)
-https://www.instagram.com/thevisionaryhusbands/reel/Df4ye6LhK_K/ | 2026-11-18 | Wed | 10:09 | Reel | 90 | 34 | 3842 | n/a | n/a | 3 | collab: thevisionaryhusbands | customer home or repost | speakeasy room build with Dimplex fireplace | no | none | Every good speakeasy needs a secret ingredient, and for The Velvet Vault, this is it ✨🤫 Creating a true speakeasy aesthe
+https://www.instagram.com/ciarakenaston/reel/DgRBMgDS8c4/ | 2026-11-27 | Fri | 20:00 | Reel | hidden | 96 | 10898 | n/a | n/a | 2 | collab: ciarakenaston | customer home or repost | antique mantel with Revillusion Herringbone, Christmas | yes | none | I’ve dreamed of having a real mantel to decorate for Christmas for years, and now it’s finally here! We found this antiq
+https://www.instagram.com/shaye_prairies/reel/DgF62SAs0pG/ | 2026-11-23 | Mon | 12:29 | Reel | 3 | 0 | 282 | n/a | n/a | 0 | collab: shaye_prairies | other (Dimplex branded delivery story template) | Dimplex delivery day, unboxing the fireplace | yes | none | (no caption)
+https://www.instagram.com/thevisionaryhusbands/reel/Df4ye6LhK_K/ | 2026-11-18 | Wed | 10:09 | Reel | 90 | 34 | 3842 | n/a | n/a | 3 | collab: thevisionaryhusbands | customer home or repost | speakeasy room build with Dimplex fireplace | yes | none | Every good speakeasy needs a secret ingredient, and for The Velvet Vault, this is it ✨🤫 Creating a true speakeasy aesthe
 https://www.instagram.com/dimplex_northamerica/p/Df0TV9NPpIZ/ | 2026-11-16 | Mon | 19:40 | Photo | 21 | 3 | n/a | n/a | n/a | 5 | none | customer home or repost | Ignite Evolve in creator home (neutralsbydanee) | no | none | Modern design, captivating flames, and a warm, inviting ambience. The Ignite Evolve makes a beautiful addition to the ho
 https://www.instagram.com/dimplex_northamerica/p/DfqbYkYmyr0/ | 2026-11-12 | Thu | 20:15 | Carousel | 25 | 7 | n/a | 3 | n/a | 5 | none | room or lifestyle interior | outdoor-certified Ignite Bold, Evolve, XL | no | none | Outdoor living doesn’t have to end with summer 🍂 Bring cozy ambience, captivating flames, and modern design to your cove
-https://www.instagram.com/ciarakenaston/reel/Dfh_SWVSnxv/ | 2026-11-09 | Mon | 13:37 | Reel | hidden | 179 | 50397 | n/a | n/a | 0 | collab: ciarakenaston | customer home or repost | Revillusion Herringbone built-ins makeover | no | "Comment SHOP for link" | Comment SHOP for link to this beautiful firebox! My living room feels so complete now! Adding the built-ins and mantel a
-https://www.instagram.com/neutralsbydanee/reel/DfTsVQGIYk2/ | 2026-11-05 | Thu | 09:52 | Reel | hidden | 91 | 8166 | n/a | n/a | 0 | collab: neutralsbydanee | customer home or repost | creator family moments by the fireplace | no | none | I thought adding a fireplace would just be another home project I’ve always wanted to do. But seeing our family spend ti
+https://www.instagram.com/ciarakenaston/reel/Dfh_SWVSnxv/ | 2026-11-09 | Mon | 13:37 | Reel | hidden | 179 | 50397 | n/a | n/a | 0 | collab: ciarakenaston | customer home or repost | Revillusion Herringbone built-ins makeover | yes | "Comment SHOP for link" | Comment SHOP for link to this beautiful firebox! My living room feels so complete now! Adding the built-ins and mantel a
+https://www.instagram.com/neutralsbydanee/reel/DfTsVQGIYk2/ | 2026-11-05 | Thu | 09:52 | Reel | hidden | 91 | 8166 | n/a | n/a | 0 | collab: neutralsbydanee | customer home or repost | creator family moments by the fireplace | yes | none | I thought adding a fireplace would just be another home project I’ve always wanted to do. But seeing our family spend ti
 https://www.instagram.com/dimplex_northamerica/reel/DfTLDCkhxqN/ | 2026-11-03 | Tue | 19:30 | Reel | 27 | 0 | 743 | n/a | n/a | 5 | none | product only | Ignite Ultra FlexFlame customization | no | none | Your flame, your way. With Ignite Ultra® FlexFlame feature, you can adjust the flame color, brightness, and style creati
 https://www.instagram.com/neutralsbydanee/reel/DfH6t-eIaoi/ | 2026-10-30 | Fri | 15:48 | Reel | hidden | 129 | 9940 | n/a | n/a | 0 | collab: neutralsbydanee | customer home or repost | Ignite Evolve 74 creator install | no | "Save this for your future fireplace or living room renovation!" | Since moving into our home, I’ve always wanted to add a fireplace to our builder-grade home and it finally happened! 🥹 I
 https://www.instagram.com/the_rustic_home/reel/De9O3Fdtp4R/ | 2026-10-26 | Mon | 08:00 | Reel | hidden | 11 | 2425 | n/a | n/a | 4 | collab: the_rustic_home | customer home or repost | DIY fireplace build, hidden drawer | no | none | It’s officially fireplace season! 🍂 My favorite time of year and one of my favorite things to build! I love how this one
@@ -56,7 +56,7 @@ https://www.instagram.com/dimplex_northamerica/p/DZTLehvnx3O/ | 2026-06-07 | Sun
 ## PART C. OBSERVATIONS
 
 1. Visual style
-Unchanged on our own posts: staged, mostly rendered interiors and flame close ups. November added an outdoor certified Ignite carousel and a repost of a creator home (neutralsbydanee). Real homes and people only in partner Reels.
+Unchanged on our own posts: staged, mostly rendered interiors and flame close ups. November added an outdoor certified Ignite carousel, a repost of a creator home (neutralsbydanee), and on shaye_prairies a Reel in a Dimplex branded "Delivery day" story template with text slides. Real homes and people only in partner Reels.
 
 2. Recurring series
 Product rotation (Ignite, Optimyst, Revillusion, Vital, Storm Surround), spec infographics for launches, the Canada summer promotion, IDS Vancouver in September, and creator and dealer collab Reels since September.
@@ -71,7 +71,12 @@ Tagline, one or two benefit sentences, fixed 4 or 5 hashtags. Partner creator ci
 Nobody on own posts. Partners: nycfireplaces_outdoor_kitchens, neutralsbydanee, ciarakenaston, thevisionaryhusbands, shaye_prairies, the_rustic_home, this_whole_house.
 
 6. Comment replies (check 5 posts: does the brand answer?)
-Not rechecked. On 2026-11-05: answered on 1 of 5.
+- DgRBMgDS8c4 (ciarakenaston collab, 96 comments): no brand reply.
+- Df4ye6LhK_K (thevisionaryhusbands collab, 34 comments, a question in the thread): no brand reply.
+- Df0TV9NPpIZ (own photo, 3 comments): no reply.
+- DfqbYkYmyr0 (own outdoor carousel, 7 comments): yes, 3 replies thanking users and Concorde Distributing.
+- Dfh_SWVSnxv (ciarakenaston collab, 179 comments): no brand reply.
+Verdict: answered on 1 of 5, same as 2026-11-05. The two Reels with the most comments of the period got no brand reply.
 
 7. What changed since the reading of 2026-11-05
 6 posts in four weeks, 4 of them creator Reels. ciarakenaston reached 50,397 views (179 comments) and 10,898 with the Revillusion Herringbone firebox, the most watched post of the five accounts in November. No own Reel. Followers 19,423 to 19,432.
@@ -80,6 +85,6 @@ Not rechecked. On 2026-11-05: answered on 1 of 5.
 
 - Read from the profile grid and the Reels tab data Instagram loads in a logged in browser, not post by post. Numbers are exact as Instagram served them on 2026-12-03.
 - Dates of posts that only show on the Reels tab come from the post ID, accurate to the minute.
-- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; for the new posts they are set from the caption and partner data, without opening each image.
-- Comment replies were not rechecked in this reading; the verdicts in point 6 are from 2026-11-05.
+- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; the new posts were classified looking at the cover image of each one.
+- Comment replies checked on the 5 most recent posts with comments, reading the first page of comments and every reply thread.
 - Partner Reels where Instagram returns a like count far below the comments are marked hidden, as in earlier readings.

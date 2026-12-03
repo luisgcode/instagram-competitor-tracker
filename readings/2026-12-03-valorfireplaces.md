@@ -7,7 +7,7 @@ Read through the browser on 2026-12-03 (ET). Scope: posts from 2026-06-03 to the
 Valor Fireplaces (valorfireplaces) | 4,351 followers | 1,300 following | 1,092 posts
 Bio: "Energy-efficient gas and electric fireplaces"
 Link: www.valorfireplaces.com
-Highlights: not read
+Highlights: Blog Posts, Best Sellers, Gas Inserts, Find a Dealer, Socials, This or That, Gas Stoves, Gas Fireplaces, Birch Logs, LX1 Pier launch, HPBExpo 2019, Highlights · Pinned: none
 
 ## PART B. POSTS
 
@@ -16,11 +16,11 @@ Columns: url | date | weekday | hour (ET) | format | likes | comments | views | 
 ```
 https://www.instagram.com/valorfireplaces/p/Dgae-cajPWE/ | 2026-12-01 | Tue | 12:10 | Photo | 14 | 0 | n/a | n/a | n/a | 7 | none | room or lifestyle interior | gas insert converts wood fireplace | no | none | Looking for a smarter way to stay warm this winter? A Valor Gas Fireplace Insert can turn your existing wood-burning fir
 https://www.instagram.com/valorfireplaces/p/DgNm_68FKFI/ | 2026-11-26 | Thu | 12:10 | Photo | 11 | 0 | n/a | n/a | n/a | 5 | none | room or lifestyle interior | dining room gathering with gas fireplace | no | none | Some of the best moments at home happen around the table, sharing a meal and enjoying the comfort of being together. As 
-https://www.instagram.com/valorfireplaces/p/DgIqkeWl1wv/ | 2026-11-24 | Tue | 14:05 | Photo | 10 | 0 | n/a | n/a | n/a | 6 | none | other (radiant heat infographic) | radiant heating technology explained | yes | none | At Valor, we engineer fireplaces around the science of warmth. Our radiant heating technology delivers warmth directly t
-https://www.instagram.com/embers_fireplaces/p/DgA1uenB828/ | 2026-11-21 | Sat | 13:11 | Photo | 26 | 0 | n/a | n/a | n/a | 0 | collab: embers_fireplaces | customer home or repost | dealer post: PE2 electric, President front | no | none | The @valorfireplaces PE2 electric fireplace with the President insert front as shown here is a more traditional design t
-https://www.instagram.com/valorfireplaces/p/Df-YiWhF9zd/ | 2026-11-20 | Fri | 14:15 | Photo | 14 | 0 | n/a | n/a | n/a | 6 | none | other (dealer locator graphic) | Find a Dealer tool | yes | "Find a Dealer" | The right fireplace project starts with the right connection. Valor’s online Find a Dealer tool makes it easy to connect
+https://www.instagram.com/valorfireplaces/p/DgIqkeWl1wv/ | 2026-11-24 | Tue | 14:05 | Photo | 10 | 0 | n/a | n/a | n/a | 6 | none | room or lifestyle interior | radiant heating technology explained | no | none | At Valor, we engineer fireplaces around the science of warmth. Our radiant heating technology delivers warmth directly t
+https://www.instagram.com/embers_fireplaces/p/DgA1uenB828/ | 2026-11-21 | Sat | 13:11 | Photo | 26 | 0 | n/a | n/a | n/a | 0 | collab: embers_fireplaces | product only | dealer post: PE2 electric, President front | no | none | The @valorfireplaces PE2 electric fireplace with the President insert front as shown here is a more traditional design t
+https://www.instagram.com/valorfireplaces/p/Df-YiWhF9zd/ | 2026-11-20 | Fri | 14:15 | Photo | 14 | 0 | n/a | n/a | n/a | 6 | none | room or lifestyle interior | Find a Dealer tool, couple planning | no | "Find a Dealer" | The right fireplace project starts with the right connection. Valor’s online Find a Dealer tool makes it easy to connect
 https://www.instagram.com/valorfireplaces/p/Df0N8Y9l8pE/ | 2026-11-16 | Mon | 15:30 | Photo | 13 | 1 | n/a | n/a | n/a | 6 | none | room or lifestyle interior | high-performing gas fireplace comfort | no | none | A fireplace should be more than a design feature. It should be a high-performing part of your home, keeping everyone com
-https://www.instagram.com/valorfireplaces/p/Dfp0dpPF9Ty/ | 2026-11-12 | Thu | 14:35 | Photo | 25 | 1 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | works in a power outage | yes | none | When the power fails, your Valor won't. A winter storm or unexpected power outage shouldn't mean losing the warmth and c
+https://www.instagram.com/valorfireplaces/p/Dfp0dpPF9Ty/ | 2026-11-12 | Thu | 14:35 | Photo | 25 | 1 | n/a | n/a | n/a | 3 | none | room or lifestyle interior | works in a power outage | no | none | When the power fails, your Valor won't. A winter storm or unexpected power outage shouldn't mean losing the warmth and c
 https://www.instagram.com/valorfireplaces/p/DfkeSZLF9vr/ | 2026-11-10 | Tue | 12:45 | Photo | 15 | 1 | n/a | n/a | n/a | 5 | none | room or lifestyle interior | quiet radiant comfort | no | none | There’s something special about quiet radiant comfort, warmth that gently fills your space and the entire household, cre
 https://www.instagram.com/valorfireplaces/p/DfVKMUxjNk8/ | 2026-11-04 | Wed | 14:01 | Photo | 15 | 0 | n/a | n/a | n/a | 4 | none | room or lifestyle interior | Valor electric fireplaces overview | no | "Explore Valor Electric Fireplaces: www.valorfireplaces.com/electric-products" | Valor Electric Fireplaces combine realistic flame visuals with impressive heat to create a welcoming atmosphere in almos
 https://www.instagram.com/valorfireplaces/p/DfKpNqtF9vF/ | 2026-10-31 | Sat | 13:00 | Photo | 14 | 1 | n/a | n/a | n/a | 5 | none | room or lifestyle interior | Halloween fireplace mood | no | none | Wishing you a spooktacular Halloween from Valor Fireplaces! This Halloween, let your fireplace set the mood. From a flic
@@ -68,7 +68,7 @@ https://www.instagram.com/valorfireplaces/p/DZVSA14kghu/ | 2026-06-08 | Mon | 13
 ## PART C. OBSERVATIONS
 
 1. Visual style
-Bright professional interiors, neutral palettes, a radiant heat infographic and a Find a Dealer graphic.
+Bright professional interiors, neutral palettes, models in winter and family scenes, no text on the November covers.
 
 2. Recurring series
 Seasonal hooks, feature explainers, online tools, dealer reposts.
@@ -83,7 +83,8 @@ Long templated captions, benefit hook, features, link in bio or find your dealer
 Empty rooms and stock style models, dealers through shared posts.
 
 6. Comment replies (check 5 posts: does the brand answer?)
-Not rechecked. On 2026-11-05: no replies.
+- Df0N8Y9l8pE, Dfp0dpPF9Ty, DfkeSZLF9vr, DfKpNqtF9vF, DfDFG_4lN0W (own photos, 1 comment each): no reply.
+Verdict: no replies on 5 of 5.
 
 7. What changed since the reading of 2026-11-05
 8 posts, all photos: power outage, radiant heat, gas inserts, Find a Dealer, a dealer repost (embers_fireplaces). 10 to 26 likes each, 0 or 1 comments. Followers 4,327 to 4,351.
@@ -92,6 +93,6 @@ Not rechecked. On 2026-11-05: no replies.
 
 - Read from the profile grid and the Reels tab data Instagram loads in a logged in browser, not post by post. Numbers are exact as Instagram served them on 2026-12-03.
 - Dates of posts that only show on the Reels tab come from the post ID, accurate to the minute.
-- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; for the new posts they are set from the caption and partner data, without opening each image.
-- Comment replies were not rechecked in this reading; the verdicts in point 6 are from 2026-11-05.
+- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; the new posts were classified looking at the cover image of each one.
+- Comment replies checked on the 5 most recent posts with comments, reading the first page of comments and every reply thread.
 - Partner Reels where Instagram returns a like count far below the comments are marked hidden, as in earlier readings.

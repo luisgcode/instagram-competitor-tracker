@@ -7,18 +7,18 @@ Read through the browser on 2026-12-03 (ET). Scope: posts from 2026-06-03 to the
 DaVinci Custom Fireplaces (davincifire) | 3,151 followers | 448 following | 749 posts
 Bio: "Zero Clearance, Safe Touch Glass, Elegant Styling. Made in America"
 Link: www.davincifireplace.com/professionals (plus 2 more links)
-Highlights: not read
+Highlights: 66ft. of Fire · Pinned: none
 
 ## PART B. POSTS
 
 Columns: url | date | weekday | hour (ET) | format | likes | comments | views | slides | reel_seconds | hashtags | collab | visual_type | topic | text_on_media | cta | caption
 
 ```
-https://www.instagram.com/lopistoves/reel/DgLnFfwy3Ae/ | 2026-11-25 | Wed | 17:38 | Reel | 127 | 11 | 4035 | n/a | n/a | 0 | collab: lopistoves, firegardenoutdoors, fireplacextrordinair | person on camera | Travis Industries Thanksgiving thank you | no | none | We’re thankful for our family of employees, dealers, reps, distributors. And most of all to those who invest in and enjo
-https://www.instagram.com/lopistoves/reel/DgLIrEJhWTC/ | 2026-11-25 | Wed | 13:10 | Reel | 45 | 6 | 1367 | n/a | n/a | 0 | collab: lopistoves, fireplacextrordinair, firegardenoutdoors | person on camera | employees say what they are thankful for | no | none | This Thanksgiving, we asked our employees to reflect on what they’re truly thankful for. Happy Thanksgiving!
-https://www.instagram.com/davincifire/reel/Df8OymXhcKL/ | 2026-11-19 | Thu | 18:17 | Reel | 131 | 0 | 12800 | n/a | n/a | 0 | none | room or lifestyle interior | Timber Fire series in lodge settings | no | question: "Have you ever seen a fireplace so rustic yet so luxurious?" | Single sided or see-thru, the Timber Fire series brings the wow factor to Montana lodge style settings. Have you ever se
-https://www.instagram.com/lopistoves/p/DfncgZdEs34/ | 2026-11-11 | Wed | 16:27 | Carousel | 44 | 2 | n/a | 6 | n/a | 0 | collab: lopistoves, fireplacextrordinair, firegardenoutdoors | event or trade show | Veterans Day at Travis Industries | no | none | Today, we’re honored to recognize the veterans who are part of the Travis Industries family. We took time today to celeb
-https://www.instagram.com/davincifire/reel/DfaeJtSvauP/ | 2026-11-06 | Fri | 15:34 | Reel | 318 | 9 | 65891 | n/a | n/a | 0 | none | product only | Timber Fire series big logs and BTUs | no | "Visit our website" | The Timber Fire series is impressively bold with large logs and massive BTUs. It’s perfect for a lodge feel or large gra
+https://www.instagram.com/lopistoves/reel/DgLnFfwy3Ae/ | 2026-11-25 | Wed | 17:38 | Reel | 127 | 11 | 4035 | n/a | n/a | 0 | collab: lopistoves, firegardenoutdoors, fireplacextrordinair | person on camera | Travis Industries staff Thanksgiving lunch | yes | none | We’re thankful for our family of employees, dealers, reps, distributors. And most of all to those who invest in and enjo
+https://www.instagram.com/lopistoves/reel/DgLIrEJhWTC/ | 2026-11-25 | Wed | 13:10 | Reel | 45 | 6 | 1367 | n/a | n/a | 0 | collab: lopistoves, fireplacextrordinair, firegardenoutdoors | person on camera | employees say what they are thankful for | yes | none | This Thanksgiving, we asked our employees to reflect on what they’re truly thankful for. Happy Thanksgiving!
+https://www.instagram.com/davincifire/reel/Df8OymXhcKL/ | 2026-11-19 | Thu | 18:17 | Reel | 131 | 0 | 12800 | n/a | n/a | 0 | none | person on camera | 72x30 Timber Fire custom gas fireplace, staff | yes | question: "Have you ever seen a fireplace so rustic yet so luxurious?" | Single sided or see-thru, the Timber Fire series brings the wow factor to Montana lodge style settings. Have you ever se
+https://www.instagram.com/lopistoves/p/DfncgZdEs34/ | 2026-11-11 | Wed | 16:27 | Carousel | 44 | 2 | n/a | 6 | n/a | 0 | collab: lopistoves, fireplacextrordinair, firegardenoutdoors | other (Veterans Day poster) | Veterans Day at Travis Industries | yes | none | Today, we’re honored to recognize the veterans who are part of the Travis Industries family. We took time today to celeb
+https://www.instagram.com/davincifire/reel/DfaeJtSvauP/ | 2026-11-06 | Fri | 15:34 | Reel | 318 | 9 | 65891 | n/a | n/a | 0 | none | person on camera | Timber Fire install with crew, big logs and BTUs | no | "Visit our website" | The Timber Fire series is impressively bold with large logs and massive BTUs. It’s perfect for a lodge feel or large gra
 https://www.instagram.com/lopistoves/reel/DfIIU3UhsLT/ | 2026-10-30 | Fri | 13:40 | Reel | 42 | 2 | 2397 | n/a | n/a | 0 | collab: lopistoves, firegardenoutdoors, fireplacextrordinair | person on camera | Halloween costume fireside skit | yes | none | Happy Halloween! 🎃 👻 🔥
 https://www.instagram.com/lopistoves/p/DfFw5Yhkra2/ | 2026-10-29 | Thu | 15:31 | Carousel | 41 | 6 | n/a | 11 | n/a | 0 | collab: lopistoves, fireplacextrordinair, firegardenoutdoors | other (office soup potluck photos) | office soup day culture | no | question: "Which one are you choosing?" | Soup day at the office hits different 🤤 Which one are you choosing? Going back for seconds? Thirds? Fourths?
 https://www.instagram.com/davincifire/reel/DfFpusat90V/ | 2026-10-29 | Thu | 14:31 | Reel | 102 | 2 | 17180 | n/a | n/a | 0 | none | person on camera | Travis Fire App launch | yes | "Download it for free on your platform of choice" | The Travis Fire App is now available! Download it for free on your platform of choice and control your DaVinci Electric 
@@ -47,7 +47,7 @@ https://www.instagram.com/davincifire/reel/DZajySZSL0d/ | 2026-06-10 | Wed | 14:
 ## PART C. OBSERVATIONS
 
 1. Visual style
-Raw phone footage, showroom and factory, lodge style installs for Timber Fire. Subtitles and title cards on most Reels.
+Raw phone footage, showroom and factory, lodge style installs for Timber Fire with staff or crew next to the unit. Bold title cards on the covers (72x30 Timber Fire, What are you thankful for).
 
 2. Recurring series
 Staff product demos (holographic, modular, Timber Fire), Travis Fire App, and group content from Travis Industries (Veterans Day, Thanksgiving, culture).
@@ -62,7 +62,9 @@ Short and conversational, product specifics, no hashtags, occasional question, w
 Staff, sales reps, factory workers, employees. No creators, no paid partners.
 
 6. Comment replies (check 5 posts: does the brand answer?)
-Not rechecked. On 2026-11-05: no replies.
+- DgLnFfwy3Ae, DgLIrEJhWTC, DfncgZdEs34, DfIIU3UhsLT (group posts, 2 to 11 comments): no reply.
+- DfaeJtSvauP (own Timber Fire Reel, 9 comments): a price question ("How much for this one?") left unanswered.
+Verdict: no replies on 5 of 5.
 
 7. What changed since the reading of 2026-11-05
 5 posts. Timber Fire series launched with two own Reels (65,891 and 12,800 views). Three group posts for Veterans Day and Thanksgiving (1,367 to 4,035 views). Followers 3,130 to 3,151.
@@ -71,6 +73,6 @@ Not rechecked. On 2026-11-05: no replies.
 
 - Read from the profile grid and the Reels tab data Instagram loads in a logged in browser, not post by post. Numbers are exact as Instagram served them on 2026-12-03.
 - Dates of posts that only show on the Reels tab come from the post ID, accurate to the minute.
-- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; for the new posts they are set from the caption and partner data, without opening each image.
-- Comment replies were not rechecked in this reading; the verdicts in point 6 are from 2026-11-05.
+- visual_type, topic, text_on_media and cta of posts already in the reading of 2026-11-05 are carried over from it; the new posts were classified looking at the cover image of each one.
+- Comment replies checked on the 5 most recent posts with comments, reading the first page of comments and every reply thread.
 - Partner Reels where Instagram returns a like count far below the comments are marked hidden, as in earlier readings.

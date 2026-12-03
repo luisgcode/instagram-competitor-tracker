@@ -28,6 +28,10 @@ window.TRACKER_DATA = {
    [
     "Reach does not turn into followers on its own",
     "Our partner Reels drew about 73,000 views in November and we gained 9 followers in four weeks. Napoleon gained 72."
+   ],
+   [
+    "Only Napoleon talks back",
+    "Napoleon answered on 4 of 5 posts checked. We answered on 1 of 5, and not on the two creator Reels with 96 and 179 comments. DaVinci, Modern Flames and Valor did not answer at all."
    ]
   ],
   "plan": [
@@ -105,8 +109,8 @@ window.TRACKER_DATA = {
      "hashtags": 0,
      "owner": "shaye_prairies",
      "partners": "collab: shaye_prairies",
-     "visual": "customer home or repost",
-     "topic": "creator fireplace Reel, no caption",
+     "visual": "Dimplex branded delivery story template",
+     "topic": "Dimplex delivery day, unboxing the fireplace",
      "cta": false,
      "caption": "(no caption)",
      "collab": true,
@@ -998,7 +1002,7 @@ window.TRACKER_DATA = {
     "points": [
      [
       "Visual style",
-      "Warm, staged interiors (most of them look rendered), a beige spec sheet template for launches, and short flame close ups on a dark background for our own Reels. Real homes and real people only appear in partner posts."
+      "Warm, staged interiors (most of them look rendered), a beige spec sheet template for launches, and short flame close ups on a dark background for our own Reels. Real homes and real people only appear in partner posts, and in November a creator Reel used a Dimplex branded \"Delivery day\" story template."
      ],
      [
       "Topics and series",
@@ -1018,7 +1022,7 @@ window.TRACKER_DATA = {
      ],
      [
       "Community",
-      "Comment replies were checked on 5 November (we answered on 1 of 5 posts) and not rechecked in this reading."
+      "We answered on 1 of the 5 posts checked (3 thank you replies on the outdoor carousel). The two creator Reels with 96 and 179 comments got no reply from us."
      ]
     ],
     "read": "Six months, 37 posts, about 1.1 of our own a week. Our own Reels get a typical 947 views, about 5 for every 100 of our 19,432 followers, and the best one reached 1,198. Partner Reels are a different scale: a typical 8,166 views, and the creator ciarakenaston reached 50,397 and 10,898 with two Reels about the Revillusion Herringbone firebox, the most watched post of any of the five accounts in November. Our own posts drew 31 comments in six months; that one Reel drew 179. Followers grew by 9 in four weeks, so the reach is not turning into followers yet.",
@@ -1085,7 +1089,7 @@ window.TRACKER_DATA = {
      "owner": "lopistoves",
      "partners": "collab: lopistoves, firegardenoutdoors, fireplacextrordinair",
      "visual": "person on camera",
-     "topic": "Travis Industries Thanksgiving thank you",
+     "topic": "Travis Industries staff Thanksgiving lunch",
      "cta": false,
      "caption": "We’re thankful for our family of employees, dealers, reps, distributors. And most of all to those who invest in and enjo",
      "collab": true,
@@ -1128,8 +1132,8 @@ window.TRACKER_DATA = {
      "hashtags": 0,
      "owner": "davincifire",
      "partners": "none",
-     "visual": "room or lifestyle interior",
-     "topic": "Timber Fire series in lodge settings",
+     "visual": "person on camera",
+     "topic": "72x30 Timber Fire custom gas fireplace, staff",
      "cta": true,
      "caption": "Single sided or see-thru, the Timber Fire series brings the wow factor to Montana lodge style settings. Have you ever se",
      "collab": false,
@@ -1150,7 +1154,7 @@ window.TRACKER_DATA = {
      "hashtags": 0,
      "owner": "lopistoves",
      "partners": "collab: lopistoves, fireplacextrordinair, firegardenoutdoors",
-     "visual": "event or trade show",
+     "visual": "Veterans Day poster",
      "topic": "Veterans Day at Travis Industries",
      "cta": false,
      "caption": "Today, we’re honored to recognize the veterans who are part of the Travis Industries family. We took time today to celeb",
@@ -1172,8 +1176,8 @@ window.TRACKER_DATA = {
      "hashtags": 0,
      "owner": "davincifire",
      "partners": "none",
-     "visual": "product only",
-     "topic": "Timber Fire series big logs and BTUs",
+     "visual": "person on camera",
+     "topic": "Timber Fire install with crew, big logs and BTUs",
      "cta": true,
      "caption": "The Timber Fire series is impressively bold with large logs and massive BTUs. It’s perfect for a lodge feel or large gra",
      "collab": false,
@@ -1729,11 +1733,11 @@ window.TRACKER_DATA = {
      ],
      [
       "Who appears",
-      "Staff and sales reps, factory workers, employees in the holiday Reels. No creators and no paid partners."
+      "Staff and sales reps next to the product, install crews, employees in the holiday Reels. No creators and no paid partners."
      ],
      [
       "Community",
-      "No replies in the five posts checked on 5 November; not rechecked in this reading."
+      "No replies on the 5 posts checked. A price question on the new Timber Fire Reel (\"How much for this one?\") is still unanswered."
      ]
     ],
     "read": "DaVinci's own Reels get a typical 14,990 views on an account with 3,151 followers, the best ratio of the five by far. The holographic reveal reached 80,271, the 50 inch demo 76,399 and the new Timber Fire Reel 65,891 on 6 November. Group Reels from the parent company sit between 1,367 and 4,035. More than half the grid is still group content (16 of 28 posts), and the own posts are what carry the account. Followers grew by 21 in four weeks.",
@@ -2202,7 +2206,7 @@ window.TRACKER_DATA = {
      ],
      [
       "Community",
-      "No replies to user comments in the posts checked on 5 November; not rechecked in this reading."
+      "The brand leaves an emoji comment on partner posts but answered no user comments in the 5 posts checked."
      ]
     ],
     "read": "3 own posts in six months and 12 published by partners. All the reach is in creator Reels: builtbycarlene reached 27,407 and 17,805 views, ourhartfulhome 8,424, against 1,608 for the brand's only own Reel. With 2,549 followers, the smallest base of the five, those Reels reach many times the audience. But nothing new came from creators in November, and the account published a single dealer photo in four weeks. A feed made only of partners stops when the partners stop.",
@@ -2308,7 +2312,7 @@ window.TRACKER_DATA = {
      "hashtags": 6,
      "owner": "valorfireplaces",
      "partners": "none",
-     "visual": "radiant heat infographic",
+     "visual": "room or lifestyle interior",
      "topic": "radiant heating technology explained",
      "cta": false,
      "caption": "At Valor, we engineer fireplaces around the science of warmth. Our radiant heating technology delivers warmth directly t",
@@ -2330,7 +2334,7 @@ window.TRACKER_DATA = {
      "hashtags": 0,
      "owner": "embers_fireplaces",
      "partners": "collab: embers_fireplaces",
-     "visual": "customer home or repost",
+     "visual": "product only",
      "topic": "dealer post: PE2 electric, President front",
      "cta": false,
      "caption": "The @valorfireplaces PE2 electric fireplace with the President insert front as shown here is a more traditional design t",
@@ -2352,8 +2356,8 @@ window.TRACKER_DATA = {
      "hashtags": 6,
      "owner": "valorfireplaces",
      "partners": "none",
-     "visual": "dealer locator graphic",
-     "topic": "Find a Dealer tool",
+     "visual": "room or lifestyle interior",
+     "topic": "Find a Dealer tool, couple planning",
      "cta": true,
      "caption": "The right fireplace project starts with the right connection. Valor’s online Find a Dealer tool makes it easy to connect",
      "collab": false,
@@ -3507,7 +3511,7 @@ window.TRACKER_DATA = {
      ],
      [
       "Community",
-      "No replies to comments in the posts checked on 5 November; not rechecked in this reading."
+      "No replies on the 5 posts checked."
      ]
     ],
     "read": "Valor posts about twice a week, almost all photos (41 of 49). Engagement is flat: 17 likes and 0.7 comments per post, and its best Reel, from a dealer, reached 1,529 views. In November it doubled down on gas season photos (power outage, radiant heat, inserts) and dropped video entirely. It is still the clearest proof that posting more often is not what moves the numbers.",
@@ -3613,7 +3617,7 @@ window.TRACKER_DATA = {
      "hashtags": 3,
      "owner": "napoleonfireplace",
      "partners": "none",
-     "visual": "tips carousel graphic",
+     "visual": "room or lifestyle interior",
      "topic": "six ways to make a space feel luxurious",
      "cta": false,
      "caption": "What makes a space feel truly luxurious? ✨ From the materials you choose to the way you light the room, thoughtful detai",
@@ -3789,7 +3793,7 @@ window.TRACKER_DATA = {
      "hashtags": 3,
      "owner": "napoleonfireplace",
      "partners": "none",
-     "visual": "room or lifestyle interior",
+     "visual": "product only",
      "topic": "Rosedale insert fresh take",
      "cta": false,
      "caption": "Get a fresh take on your fireplace, without starting from scratch. 🔥 Whether you’re giving an old wood-burning fireplace",
@@ -5978,7 +5982,7 @@ window.TRACKER_DATA = {
      ],
      [
       "Community",
-      "Answered questions on 4 of 5 posts checked on 5 November, the only one of the five that does it regularly; not rechecked in this reading."
+      "Answered on 4 of the 5 posts checked, with short, warm replies that tag the user. The only one of the five that does it regularly."
      ]
     ],
     "read": "Napoleon posts about 3.7 times a week, double anyone else. Its own product Reels get a typical 1,219 views. Its paid Design Council Reels get a typical 10,808 and reached 33,092 as late as 4 November, but the three Council Reels after that (13, 19 and 23 November) got only 872 to 2,614, and the Council photos of 22 and 26 October and 2 December have 11 to 20 likes against 141 to 491 for the earlier ones. The paid promotion looks paused since late October for photos and mid November for Reels. Reach here was bought, and it drops when the budget does. Followers grew by 72 in four weeks, the most of the five.",
